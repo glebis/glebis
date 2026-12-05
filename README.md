@@ -4,6 +4,8 @@ I build tools for creative work, knowledge, and personal data, often with agents
 
 Based in Berlin. [Website](https://glebkalinin.com/) · [LinkedIn](https://www.linkedin.com/in/glebkalinin/)
 
+<a href="https://ko-fi.com/kalinin"><img src="https://storage.ko-fi.com/cdn/kofi2.png" alt="Support my work on Ko-fi" height="36"></a>
+
 ## Selected projects
 
 The first projects combine sustained development, recent work, and public interest. Each links to its repository for a closer look.
