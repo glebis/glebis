@@ -20,11 +20,10 @@ The first projects combine sustained development, recent work, and public intere
 
 ## More projects
 
-- **[Verity](https://github.com/glebis/verity-agent)** — A personal Telegram agent combining research, knowledge workflows, voice and media, scheduling, and per-user data controls.
+- **[Prose Quorum](https://github.com/glebis/prose-quorum)** — A writing reviewer whose independent model panel flags clichés, jargon, and flat rhythm. Agreement rules determine which rewrites are applied; its editor lets the writer inspect each change.
 - **[CONFIDE](https://github.com/glebis/confide)** — A local-first, bilingual transcript de-identification toolkit and synthetic benchmark with re-identification tests for sensitive therapy and coaching data.
 - **[pi-extensions](https://github.com/glebis/pi-extensions)** — Extensions connecting a coding agent to answer panels, Telegram, and multi-agent workspaces. They also support bounded goal loops and independent specification reviews before implementation, with explicit controls for consent and cleanup.
 - **[Agentic Research Toolkit](https://github.com/glebis/agentic-research-toolkit)** — A research workflow that ties claims to opened sources and keeps unknowns explicit. It supports evidence-led shortlists and checks citations in generated research reports before they are used for decisions.
-- **[Solopreneur Ops Vault](https://github.com/glebis/solopreneur-ops-vault)** — An operations dashboard for independent educators that turns agent-prepared research and content work into a short list of daily actions. [Live site](https://solo.salient.community/)
 - **[Goal-Driven AI Companion](https://github.com/glebis/goal-driven-ai-companion)** — A dialogue-led coaching package for exploring priorities, choosing a focus, and setting optional goals. It makes profile saving optional and explains cloud data handling before collecting personal context.
 - **[pii-pdf](https://github.com/glebis/pii-pdf)** — An experimental local tool that detects possible personal data in PDFs and writes separate redacted copies for review. Its machine-readable results never claim that anonymization has been validated.
 - **[GitHub Projects for bb](https://github.com/glebis/bb-plugin-github-projects)** — A workspace for viewing and editing tasks across GitHub Projects, with lists, boards, and discussions. GitHub stays the source of truth; writes use explicit saves and partial failures are surfaced.
