@@ -6,19 +6,21 @@ Based in Berlin. [Website](https://glebkalinin.com/) · [Work with me](https://g
 
 <a href="https://ko-fi.com/kalinin"><img src="https://storage.ko-fi.com/cdn/kofi2.png" alt="Support my work on Ko-fi" height="36"></a>
 
-## Recently released projects
+## Recently active projects
 
 <!-- recent-releases:start -->
-- 2026-12-30 · [CONFIDE PII Wide v0.2.0a1](https://github.com/glebis/confide-pii/releases/tag/v0.2.0a1) · pre-release · [evaluation kit](https://github.com/glebis/confide-pii/releases/tag/evals-names-v1)
-- 2026-12-24 · [CONFIDE Desktop v0.1.0](https://github.com/glebis/confide/releases/tag/v0.1.0)
-- 2026-12-24 · [Prose Quorum v0.1.2](https://github.com/glebis/prose-quorum/releases/tag/v0.1.2)
-- 2026-12-21 · [Humane Agentic Design v0.31.0](https://github.com/glebis/humane-agentic-design/releases/tag/v0.31.0)
-- 2026-12-15 · [The Near Twins v1.0](https://github.com/glebis/near-twins/releases/tag/v1.0)
-- 2026-11-29 · [cenno v0.7.0](https://github.com/glebis/cenno/releases/tag/v0.7.0)
-- 2026-10-09 · [Goal-Driven AI Companion v0.3.0](https://github.com/glebis/goal-driven-ai-companion/releases/tag/v0.3.0)
-- 2026-09-01 · [Cull v0.6.2](https://github.com/glebis/cull/releases/tag/v0.6.2)
-- 2026-06-02 · [genome-toolkit v0.4.0](https://github.com/glebis/genome-toolkit/releases/tag/v0.4.0)
-- 2026-04-16 · [groundwork v0.1.0](https://github.com/glebis/groundwork/releases/tag/v0.1.0)
+- 2026-12-30 · [CONFIDE PII Wide](https://github.com/glebis/confide-pii) — offline personal-information masking · [preview v0.2.0a1](https://github.com/glebis/confide-pii/releases/tag/v0.2.0a1) · [evals](https://github.com/glebis/confide-pii/releases/tag/evals-names-v1)
+- 2026-12-30 · [Cull](https://github.com/glebis/cull) — local-first photo review and curation
+- 2026-12-30 · [PiBot](https://github.com/glebis/pibot) — personal agent companions
+- 2026-12-28 · [Claude Skills](https://github.com/glebis/claude-skills) — reusable agent workflows
+- 2026-12-28 · [Genome Toolkit](https://github.com/glebis/genome-toolkit) — genomics evidence and interpretation toolkit
+- 2026-12-28 · [Humane Agentic Design](https://github.com/glebis/humane-agentic-design) — design method and skills
+- 2026-12-27 · [Agentic Research Toolkit](https://github.com/glebis/agentic-research-toolkit) — evidence-led research and reporting
+- 2026-12-26 · [cenno](https://github.com/glebis/cenno) — agent questions and answer panels
+- 2026-12-24 · [CONFIDE Desktop & Benchmark](https://github.com/glebis/confide) — local transcript de-identification and benchmark · [v0.1.0](https://github.com/glebis/confide/releases/tag/v0.1.0)
+- 2026-12-24 · [ChatGPT Astra Skills](https://github.com/glebis/chatgpt-astra-skills) — art direction and visualisation skills
+- 2026-12-24 · [Prose Quorum](https://github.com/glebis/prose-quorum) — multi-model writing review · [v0.1.2](https://github.com/glebis/prose-quorum/releases/tag/v0.1.2)
+- 2026-12-17 · [Astra Visualisation Workshop](https://github.com/glebis/astra-visualisation-workshop) — hands-on data visualisation examples
 <!-- recent-releases:end -->
 
 ## Selected projects
@@ -49,6 +51,6 @@ The first projects combine sustained development, recent work, and public intere
 
 ## Teaching and contact
 
-I also teach [Goal-Driven Design with AI](https://ai-design.salient.community/), a five-week course on designing with agents.
+I also teach workshops and courses on working with AI. [See my current programs](https://glebkalinin.com/programs/).
 
 [Website](https://glebkalinin.com/) · [LinkedIn](https://www.linkedin.com/in/glebkalinin/) · [Telegram](https://t.me/glebkalinin)
