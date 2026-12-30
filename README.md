@@ -9,6 +9,7 @@ Based in Berlin. [Website](https://glebkalinin.com/) · [Work with me](https://g
 ## Recently active projects
 
 <!-- recent-releases:start -->
+- 2026-12-30 · [ChatGPT Astra Skills](https://github.com/glebis/chatgpt-astra-skills) — art direction and visualisation skills
 - 2026-12-30 · [CONFIDE PII Wide](https://github.com/glebis/confide-pii) — offline personal-information masking · [preview v0.2.0a1](https://github.com/glebis/confide-pii/releases/tag/v0.2.0a1) · [evals](https://github.com/glebis/confide-pii/releases/tag/evals-names-v1)
 - 2026-12-30 · [Cull](https://github.com/glebis/cull) — local-first photo review and curation
 - 2026-12-30 · [PiBot](https://github.com/glebis/pibot) — personal agent companions
@@ -18,7 +19,6 @@ Based in Berlin. [Website](https://glebkalinin.com/) · [Work with me](https://g
 - 2026-12-27 · [Agentic Research Toolkit](https://github.com/glebis/agentic-research-toolkit) — evidence-led research and reporting
 - 2026-12-26 · [cenno](https://github.com/glebis/cenno) — agent questions and answer panels
 - 2026-12-24 · [CONFIDE Desktop & Benchmark](https://github.com/glebis/confide) — local transcript de-identification and benchmark · [v0.1.0](https://github.com/glebis/confide/releases/tag/v0.1.0)
-- 2026-12-24 · [ChatGPT Astra Skills](https://github.com/glebis/chatgpt-astra-skills) — art direction and visualisation skills
 - 2026-12-24 · [Prose Quorum](https://github.com/glebis/prose-quorum) — multi-model writing review · [v0.1.2](https://github.com/glebis/prose-quorum/releases/tag/v0.1.2)
 - 2026-12-17 · [Astra Visualisation Workshop](https://github.com/glebis/astra-visualisation-workshop) — hands-on data visualisation examples
 <!-- recent-releases:end -->
